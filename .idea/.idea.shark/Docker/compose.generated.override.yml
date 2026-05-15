@@ -1,0 +1,21 @@
+# This is a generated file. Not intended for manual editing.
+services:
+  api:
+    build:
+      context: "/mnt/707CAE7A7CAE3AAC/Masters/NET/shark"
+      dockerfile: "api/Dockerfile"
+      target: "base"
+    command: []
+    entrypoint:
+    - "dotnet"
+    - "/app/bin/Debug/net8.0/api.dll"
+    environment:
+      ASPNETCORE_ENVIRONMENT: "Development"
+      DOTNET_USE_POLLING_FILE_WATCHER: "true"
+    image: "api:dev"
+    ports: []
+    volumes:
+    - "/mnt/707CAE7A7CAE3AAC/Masters/NET/shark/api:/app:rw"
+    - "/mnt/707CAE7A7CAE3AAC/Masters/NET/shark:/src:rw"
+    - "/home/ahmedhamdi/.nuget/packages:/home/app/.nuget/packages"
+    working_dir: "/app"
